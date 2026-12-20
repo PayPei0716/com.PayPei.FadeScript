@@ -1,0 +1,7 @@
+{
+  "name": "com.PayPei.FadeScript",
+  "version": "0.1.0",
+  "displayName": "FadeScript",
+  "description": "シーンを切り替える際にフェードインとフェードアウトを行う",
+  "unity": "2022.3"
+}
